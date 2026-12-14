@@ -1,4 +1,7 @@
-"""One line to your boss you'd never send."""
+"""One line to your boss you'd never send.
+
+Written for the make.fun one-line bounty; entry.txt holds the line.
+"""
 
 import os
 from pathlib import Path
